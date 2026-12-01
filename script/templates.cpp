@@ -14,6 +14,7 @@ using ll = long long;
 #define all(v) (v).begin(), (v).end()
 inline void yn(bool x) { cout << (x ? "Yes" : "No") << "\n"; }
 constexpr char el = '\n';
+constexpr ll inf = LLONG_MAX >> 2;
 
 int main() {
     ios::sync_with_stdio(false);
