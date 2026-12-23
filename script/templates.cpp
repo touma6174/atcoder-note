@@ -9,8 +9,10 @@
 using namespace atcoder;
 using namespace std;
 using ll = long long;
-#define rep(i, n) for (int i = 0; i < (int)(n); ++i)
-#define rep2(i, s, n) for (int i = (s); i < (int)(n); ++i)
+using pq = priority_queue<ll>;
+using qp = priority_queue<ll, vector<ll>, greater<ll>>;
+#define rep(i, n) for (ll i = 0; i < (ll)(n); ++i)
+#define rep2(i, s, n) for (ll i = (s); i < (ll)(n); ++i)
 #define all(v) (v).begin(), (v).end()
 inline void yn(bool x) { cout << (x ? "Yes" : "No") << "\n"; }
 constexpr char el = '\n';
