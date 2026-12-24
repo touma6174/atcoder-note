@@ -178,7 +178,7 @@ def f(N):
 
 もしこのようなコードを実行しなければならない場合、 `functools.cache` を使うとうまくいくことがあります。メモ化再帰と呼ばれるテクニックです。
 
-abc275 の D 問題に AC できるコードです。計算量は $O(\log^2N)$ 時間らしいです（解説）。
+[abc275-D](https://atcoder.jp/contests/abc275/tasks/abc275_d) に AC できるコードです。計算量は $O(\log^2N)$ 時間らしいです（解説より）。
 
 ```python
 from functools import cache
@@ -275,7 +275,7 @@ PyPy はもう少し早いですが、再帰などではCPythonより遅くな�
 
 for文はPyPyのJITコンパイルが効きます。
 
-ABC486 の D 問題では $N\leq6000$ で、 $O(N^2)$ で CPython だと TLE $\times 24$ 、 PyPy だと AC でした。
+[ABC486-D](https://atcoder.jp/contests/abc486/tasks/abc486_d) では $N\leq6000$ で、想定解法 $O(N^2)$ 時間だったため [CPython](https://atcoder.jp/contests/abc486/submissions/81641420) だと TLE $\times 26$ 、 [PyPy](https://atcoder.jp/contests/abc486/submissions/81641432) だと AC (194ms) でした。
 
 また、できるだけ内部の処理が C や C++ で書かれている関数を使うと速くなります。
 
@@ -292,7 +292,7 @@ for i in range(N):
 print(s)
 ```
 
-このように書くと高速です。リストはミュータブル（変更可）であり、
+このように書くと高速です。リストはミュータブル（変更可）であり、末尾への要素の追加は $O(1)$ です。
 
 ```python
 N = int(input())
