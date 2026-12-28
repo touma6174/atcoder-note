@@ -11,8 +11,6 @@
 using namespace atcoder;
 using namespace std;
 using ll = long long;
-using pq = priority_queue<ll>;
-using qp = priority_queue<ll, vector<ll>, greater<ll>>;
 #define rep(i, n) for (ll i = 0; i < (ll)(n); ++i)
 #define rep2(i, s, n) for (ll i = (s); i < (ll)(n); ++i)
 #define all(v) (v).begin(), (v).end()
