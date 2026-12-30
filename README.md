@@ -17,3 +17,37 @@
 - script
 
     サンプルコードです。多くはAtCoderの入力形式に最適化されています。
+
+## `templates.cpp` について
+
+Pythonは今のところ分かりずらい箇所はないと思われますが、C++は複雑であり、ここでかるーく説明をします。
+
+### `#ifdef ONLINE_JUDGE` ~ `#endif`
+
+上がAtCoder、下がローカル環境で読み込まれるものです。
+
+- 上
+
+    aclibraryとbitsなんちゃらを読み込んでいます。また、高速化のために `#pragma` 3行をつけています。
+
+- 下
+
+    `acl_bits_cpp-dump.hpp` の内容はこれです。
+
+    ```c++
+    #include <atcoder/all>
+    #include <bits/stdc++.h>
+    #include <cpp-dump/cpp-dump.hpp>
+    ```
+
+    上2つは先述の通りで、[cpp-dump](https://github.com/sassan-dev/cpp-dump)はリンク先のreadmeや記事をご覧ください。
+
+    簡単に言うと、 `vector` とか標準で出力できない型をデバッグで出力するものです。
+
+    `#define _GLIBCXX_DEBUG` は、配列などの範囲外アクセスでエラーを吐くようにするマクロです。これをAtCoder上でもつけないのは、 `priority_queue` などで動作が遅くなる場合があるからです（[APG4B](https://atcoder.jp/contests/apg4b/tasks/APG4b_n#:~:text=注意：_GLIBCXX_DEBUGを使用することで、後に登場するpriority_queueなど、一部の処理の実行速度が遅くなってしまうことが確認されています。使用の際はご注意ください。)などにも記載あり）。
+
+    `dump` は `cpp-dump` のマクロであり、上では無に置き換えることで提出時には無効化されるようになっています（最悪、エラー出力なので影響は小さい）。
+
+### そのほか
+
+たぶん読めばわかります。 `inf` は数倍してもオーバーフローしないようにしているぐらいです。
