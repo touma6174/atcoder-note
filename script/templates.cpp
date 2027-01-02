@@ -17,14 +17,14 @@ using ll = long long;
 using pll = pair<ll, ll>;
 template <typename T>
 using vec = vector<T>;
-template <typename T1, typename T2>
-using unmap = unordered_map<T1, T2>;
-template <typename T>
-using unset = unordered_set<T>;
 #define rep(i, n) for (ll i = 0; i < (ll)(n); ++i)
 #define rep2(i, s, n) for (ll i = (s); i < (ll)(n); ++i)
 #define all(v) (v).begin(), (v).end()
 inline void yn(bool x) { cout << (x ? "Yes" : "No") << "\n"; }
+template <class T, class U>
+istream &operator>>(istream &is, pair<T, U> &p) { return is >> p.first >> p.second; }
+template <class T, class U>
+ostream &operator<<(ostream &os, const pair<T, U> &p) { return os << p.first << ' ' << p.second; }
 constexpr char el = '\n';
 constexpr ll inf = LLONG_MAX >> 2;
 
